@@ -1,0 +1,5 @@
+*.pdf
+!GXD_Poster_ANS.pdf
+*.tiff
+*.png
+*.pptx
